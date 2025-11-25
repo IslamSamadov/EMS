@@ -1,0 +1,17 @@
+C:\Users\islam\source\repos\EMS\EMS\bin\Debug\net8.0\EMS.exe
+C:\Users\islam\source\repos\EMS\EMS\bin\Debug\net8.0\EMS.deps.json
+C:\Users\islam\source\repos\EMS\EMS\bin\Debug\net8.0\EMS.runtimeconfig.json
+C:\Users\islam\source\repos\EMS\EMS\bin\Debug\net8.0\EMS.dll
+C:\Users\islam\source\repos\EMS\EMS\bin\Debug\net8.0\EMS.pdb
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\EMS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\EMS.AssemblyInfoInputs.cache
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\EMS.AssemblyInfo.cs
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\EMS.csproj.CoreCompileInputs.cache
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\EMS.dll
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\refint\EMS.dll
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\EMS.pdb
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\EMS.genruntimeconfig.cache
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\ref\EMS.dll
+C:\Users\islam\source\repos\EMS\EMS\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\EMS.csproj.AssemblyReference.cache
+C:\Users\islam\source\repos\EMS\EMS\obj\Debug\net8.0\EMS.csproj.Up2Date
